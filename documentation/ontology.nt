@@ -36,6 +36,7 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/turismo> <http://www.w3.org/2000/01/rdf-schema#label> "Tourism"@en .
 <https://edint.es/def/turismo> <http://www.w3.org/2000/01/rdf-schema#label> "Turismo"@es .
 <https://edint.es/def/turismo> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
+<https://edint.es/def/turismo> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-turismo/releases/tag/v0.2.1> .
 <https://edint.es/def/turismo> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-turismo> .
 <https://edint.es/def/turismo> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/turismo> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

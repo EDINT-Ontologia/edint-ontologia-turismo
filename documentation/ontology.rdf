@@ -36,6 +36,7 @@
         <rdfs:label xml:lang="en">Tourism</rdfs:label>
         <rdfs:label xml:lang="es">Turismo</rdfs:label>
         <owl:versionInfo>0.2.2</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-turismo/releases/tag/v0.2.1"/>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-turismo"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
